@@ -3,3 +3,7 @@
 - Marcos Redondo Madruga (Leader)
 - Carmen Cabañas Bógalo
 - Javier Alemany Abril
+- Felipe Alcázar Gómez
+- Boran Demir 
+- Cenk Karakas 
+
