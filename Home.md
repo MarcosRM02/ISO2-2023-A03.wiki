@@ -1,5 +1,5 @@
 # Welcome to the ISO2-2023-A03 wiki!
-## Members working on this project:
+## People working on this project:
 - Marcos Redondo Madruga (Leader)
 - Carmen Cabañas Bógalo
 - Javier Alemany Abril
