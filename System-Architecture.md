@@ -2,7 +2,7 @@
 ## Systems and modules
 
 |   |  Module 1: event management | Module 2: attendance  | Module 3  | Module 4  | Module 5  | Module 6  |   |   |   |   |   |   |   |   |   |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| System 1: Teaching event organizer  | :**X**: | :**X**:  |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| System 2: Event attendee  | :**X**:  | :**X**:  |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| System 3 Managers of educational events |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| System 1: Teaching event organizer  | **X** | **X**  |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| System 2: Event attendee  | **X**  |**X**  |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| System 3 Managers of educational events |   | **X**   |   |   |   |   |   |   |   |   |   |   |   |   |   |
