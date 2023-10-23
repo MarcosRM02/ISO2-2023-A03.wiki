@@ -3,6 +3,6 @@
 
 |   |  Module 1 | Module 2  | Module 3  | Module 4  | Module 5  | Module 6  |   |   |   |   |   |   |   |   |   |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| System 1  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| System 2  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| System 3  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| System 1: Teaching event organizer  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| System 2: Event attendee  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| System 3 Managers of educational events |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
