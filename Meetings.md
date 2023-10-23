@@ -1,0 +1,1 @@
+This page shows the all the information about the meetings, such as how we are organizing for the next milestone or the decisions taken.
