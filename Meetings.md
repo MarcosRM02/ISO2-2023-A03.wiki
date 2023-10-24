@@ -6,4 +6,8 @@ The day of the meeting chosen by the team is Saturdays in the afternoons. Furthe
   
   
 # Meeting #1 - 24/10/2023  
-The aim of this meeting is determining the final functional requirements. For the initial iteration (It0), we will start dividing these requirements by each of the modules and explain them individually. We are also going to relate each of them with a Use-Case and, after an analysis of the dependencies between them, we are going to assign a priority to each of them.
+The aim of this meeting is determining the final functional requirements. For the initial iteration (It0), we will start dividing these requirements by each of the modules and explain them individually. We are also going to relate each of them with a Use-Case and, after an analysis of the dependencies between them, we are going to assign a priority to each of them. As we consent in the last meeting, we will work in pairs. For this assignments the groups will be:  
+ - FR from Module 1 - Event Management: Felipe Alcázar Gómez & Carmen Cabañas Bógalo
+ - FR from Module 2 - Attendance: Alonso Crespo Fernández & Javier Alemany Abril
+ - FR from Module 3 - Quality Services: Boran Demir & Cenk Karakas
+ - FR from Module 4 - Queries: Marcos Redondo Madruga & Manuel Avilés Rodríguez
