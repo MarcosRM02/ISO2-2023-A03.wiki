@@ -5,4 +5,7 @@
 |:---:|:---:|:---:|:---:|:---:|
 | System 1: Teaching event organizer  | **X** | **X**  | **X**  | **X**  |
 | System 2: Event attendee  | **X**  |**X**  |   | **X**  |
-| System 3 Managers of educational events |   | **X**   | **X**  |
+| System 3: Managers of educational events |   | **X**   | **X**  |
+
+## Functional Requirements
+### Module 1: Event Management
