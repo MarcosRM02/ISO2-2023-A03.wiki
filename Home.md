@@ -4,8 +4,7 @@
 - Carmen Cabañas Bógalo (Secretary)
 - Javier Alemany Abril
 - Felipe Alcázar Gómez
-- Boran Demir 
-- Cenk Karakas 
+- Boran Demir
 - Alonso Crespo Fernández
 - Manuel Avilés Rodríguez
 
