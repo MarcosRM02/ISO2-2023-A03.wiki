@@ -26,14 +26,14 @@ So we have stablished three different modules used by the different types of use
 
 Each of those modules is going to have a set of **Functional Requirements**, which are:
 ***
-## Functional Requirements of Teaching Event Organizer Module:
+## 2.1. Functional Requirements of Teaching Event Organizer Module:
 * FR1 -> Handling event schedules
 * FR2 -> Collect student attendance
 * FR3 -> Generate certificates of attendance
 * FR4 -> Launch and Manage surveys
 * FR5 -> Manage queries
 ***
-## Functional Requirements of Event Attendee Module:
+## 2.2. Functional Requirements of Event Attendee Module:
 * FR6 -> Consult events
 * FR7 -> Add events and Create alarms
 * FR8 -> Register for a given event
@@ -42,7 +42,7 @@ Each of those modules is going to have a set of **Functional Requirements**, whi
 * FR11 -> Perform queries
 * FR12 -> Request and Collect attendance
 ***
-## Functional Requirements of Educational Atendee Event Module:
+## 2.3. Functional Requirements of Educational Atendee Event Module:
 * FR13 -> Assign students
 * FR14 -> Assign teachers
 * FR15 -> Generate reports of the organizational activity
