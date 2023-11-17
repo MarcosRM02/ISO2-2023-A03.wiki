@@ -5,11 +5,6 @@ The groups are the following:
 * Felipe and Alonso
 * Boran, Manuel and Marcos 
 
-
-
-
-
-
 # 2. Functional Requirements
 
 After analyzing the statement of the proyect, we have conclude that the system has three different actors:
@@ -25,6 +20,7 @@ So we have stablished three different modules used by the different types of use
 * Educational Atendee Event Module -> Used by Event Managers.
 
 Each of those modules is going to have a set of **Functional Requirements**, which are:
+
 ***
 ## 2.1. Functional Requirements of Teaching Event Organizer Module:
 * FR1 -> Handling event schedules
@@ -50,7 +46,7 @@ Each of those modules is going to have a set of **Functional Requirements**, whi
 * FR17 -> Generate reports on the results of quality surveys
 ***
 ## 2.4. Grouping Functional Requirements:
-
+We have thought that it would be interseting to group the functional requirements that cover similar functionalities, in order to reduce the complexity the system.
 
 * FR1 -> Handling event schedules                               
 * FR2 -> Collect student attendance 
@@ -64,7 +60,7 @@ Each of those modules is going to have a set of **Functional Requirements**, whi
 * FR10 -> Assign Users to an Activity
 * FR11 -> Genrate Reports
 ***
-2.5. Mapping Functional Requirements
+## 2.5. Mapping Functional Requirements
 
 | FR   | UC   | Priority | Iteration | Objective                           |
 |------|------|----------|-----------|-------------------------------------|
