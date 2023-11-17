@@ -32,3 +32,8 @@ It has had a duration of an hour and a half. The decisions taken are:
 For the next meeting, the goals to achieve are:
 1. To do a requirement analysis
 2. To set the number of iterations needed
+  
+----  
+  
+# Meeting #3 - 17/11/2023  
+ 
