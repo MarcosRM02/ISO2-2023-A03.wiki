@@ -51,6 +51,22 @@ Each of those modules is going to have a set of **Functional Requirements**, whi
 
 
 
+| FR | UC | Priority | Iteration| Objective |
+|--------------|--------------|--------------|--------------|--------------|
+|  FR1  |  1  |     |              |              |
+|  FR5  |  2  |    |              |              |
+|   FR6  | 3    |     |              |              |
+| FR7 | 3|
+| FR10| 4|
+| FR2|5|
+| FR3|6|
+|FR4|6|
+|FR8|7|
+|FR9|7|
+|FR11|7|
+
+
+
 
 
 
