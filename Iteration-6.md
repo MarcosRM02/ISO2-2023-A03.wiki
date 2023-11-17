@@ -1,6 +1,6 @@
 Iteration 6 corresponds to FR2 and UC2 "Collect student attendance".
 
-### 1. REQURİMENTS:
+# 1. REQURİMENTS:
 
 ***
 Administration able to :
