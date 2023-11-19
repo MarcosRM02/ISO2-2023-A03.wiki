@@ -10,7 +10,7 @@
 
 
 # Confidentiality
-
+It is one of the main characteristics in terms of security of a software product. It is in charge of hiding and protecting sensitive information from being accessed, shared, modified or badly use by non-authorized people. In order for his feature to be reached, we need to identify at the Analysis phase which is the sensitive data that our system will handle, such as the personal information of administrative people, teachers or students. It is also necessary to spend some time with this quality characteristic at the Implementation phase, as there must be secure accessing controls and data encryption. Finally, the proper functioning of this feature must be checked and revised at testing and maintenance phases.
 
 
 #  Authenticity
