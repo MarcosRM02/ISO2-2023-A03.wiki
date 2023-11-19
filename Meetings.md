@@ -36,4 +36,20 @@ For the next meeting, the goals to achieve are:
 ----  
   
 # Meeting #3 - 17/11/2023  
- 
+ This meeting has lasts 3 hours. The main objectives of this meeting were finally declaring which are the use cases, setting their priorities and distributing some work.  
+ 1. Use Case Determination
++ In order to define each CUD, we had first to discuss which functional requirements could be grouped. In this way, we are able to reduce the number of FR from 17 to 11.
++ As it is said in the statement, we have set the relation 1 FR - 1 CUD, having a result of 11 use cases.
+  
+2. Priorities assignment
++ Once each use case is clearly defined, they must be linked to one iteration each. So as to do that, it is necessary to set a priority order.
++ The team has debated which are the dependencies between all the CUDs, having a final list of 11 iterations.
+  
+3. Work allocation
++ We have different points we need to complete before starting iteration 1, such as:
+- From Configuration Management: Indicate versioning, release plan, etc.
+- From Quality Management: Explain how at least 3 quality characteristics can be introduced in our project.
+- Determine a planning for the team to follow in order to have the project scheduled.
+  
+----  
+  
