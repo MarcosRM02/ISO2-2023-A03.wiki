@@ -15,7 +15,10 @@ It is one of the main characteristics in terms of security of a software product
 
 #  Authenticity
 It belongs to design and implemetation phases. It is refered to the verify of the users identity and the data integrity.
-This quality characteristic must be taken into account at the firsts phases of the project, including it in the iteration 0 of it.  Although it is thought to be implemented at the beginning of the project,it is necesary to have a maintenance every concret period of time.  Implementing authenticity in our software means to create a system which can ensure that the appropiate person can access to the system and to the correct information.  This implies to protect the information,force the user to use secure passwords
+This quality characteristic must be taken into account at the firsts phases of the project, including it in the iteration 0 of it.  
+Although it is thought to be implemented at the beginning of the project,it is necesary to have a maintenance every concret period of time.  
+Implementing authenticity in our software means to create a system which can ensure that the appropiate person can access to the system and to the correct information.  
+This implies to protect the information,force the user to use secure passwords
 and reviewing it in order to detect and correct security problems.  We will take into account this quality feature to ensure users don't encounter issues while performing their roles within the software, by protecting various sources such as the information used by the program or the software's structure through maintenances.
 
 
