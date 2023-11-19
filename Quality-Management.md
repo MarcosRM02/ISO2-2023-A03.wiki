@@ -14,11 +14,12 @@
 
 
 #  Authenticity
-
-Seria un requisito funcional ya que el usuario debe ser quien use el programa,utilizando distintas funcionalidades como el inicio de sesión o
-la seleccion de rol dentro de un programa, teniendo en cuenta que quedaran registradas las actividades que realice el usuario en todo momento.
-Este perteneceria a la etapa de diseño ya que el sistema se planteara de tal manera que el usuario lo pueda utilizar de manera correcta.Implicaria una mayor inversion de tiempo
-a la hora de desarrollar el programa ya que hay que tener en cuenta los distintos tipos de roles que van a haber(el programa no se generaliza para un tipo de usuario).
+It belongs to design and implemetation phases. It is refered to the verify of the users identity and the data integrity.
+This quality characteristic must be taken into account at the firsts phases of the project, including it in the iteration 0 of it. Although it is thought to be implemented at the beginning of the project,
+it is necesary to have a maintenance every concret period of time.
+Implementing authenticity in our software means to create a system which can ensure that the appropiate person can access to the system and to the correct information.This implies to protect the information,force the user to use secure passwords
+and reviewing it in order to detect and correct security problems.
+We will take into account this quality feature to ensure users don't encounter issues while performing their roles within the software, by protecting various sources such as the information used by the program or the software's structure through maintenances.
 
 
 # Modularity
