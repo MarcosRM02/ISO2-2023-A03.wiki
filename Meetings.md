@@ -46,10 +46,10 @@ For the next meeting, the goals to achieve are:
 + The team has debated which are the dependencies between all the CUDs, having a final list of 11 iterations.
   
 3. Work allocation
-+ We have different points we need to complete before starting iteration 1, such as:
-- From Configuration Management: Indicate versioning, release plan, etc.
-- From Quality Management: Explain how at least 3 quality characteristics can be introduced in our project.
-- Determine a planning for the team to follow in order to have the project scheduled.
+ + We have different points we need to complete before starting iteration 1, such as:
+  - From Configuration Management: Indicate versioning, release plan, etc.
+  - From Quality Management: Explain how at least 3 quality characteristics can be introduced in our project.
+  - Determine a planning for the team to follow in order to have the project scheduled.
   
 ----  
   
