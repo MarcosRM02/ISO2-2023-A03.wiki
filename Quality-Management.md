@@ -1,12 +1,9 @@
 [Meeting #3](Meetings/Meeting #3 - 17/11/2023)
 
 - Introduccion 
-- Por caracteristica
-    + De qué se trata
-    + Cuándo es añadida en nuestro proyecto
-    + Cómo se puede implementar
-    + Cómo podría afectar a nuestro proyecto (Más menos = anterior ¿?)
 
+This section will show the quality characteristics that we have chosen in the meeting 3 in order to implement them in our software product. As our software system is thought to be multiuser and it works with personal data, we have decided that two principal aspects
+of our product will be authenticity and confidentiality. Modularity has been chosen because it makes easier the development of the software due to dividing the system in smaller pieces.
 
 
 # Confidentiality
