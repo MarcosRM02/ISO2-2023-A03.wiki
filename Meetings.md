@@ -36,7 +36,7 @@ For the next meeting, the goals to achieve are:
 ----  
   
 # Meeting #3 - 17/11/2023  
- This meeting has lasts 3 hours. The main objectives of this meeting were finally declaring which are the use cases, setting their priorities and distributing some work.  
+ This meeting has lasted 3 hours. The main objectives of this meeting were finally declaring which are the use cases, setting their priorities and distributing some work.  
  1. Use Case Determination
     + In order to define each CUD, we had first to discuss which functional requirements could be grouped. In this way, we are able to reduce the number of FR from 17 to 11.
     + As it is said in the statement, we have set the relation 1 FR - 1 CUD, having a result of 11 use cases.
@@ -52,5 +52,10 @@ For the next meeting, the goals to achieve are:
        - Determine a planning for the team to follow in order to have the project scheduled.  
   
 ----  
-# Meeting #4: 21/11/2023
-  
+# Meeting #4 - 21/11/2023
+  This meeting has been made after Ismael's feedback, and it has had a duration of 3 hours. We have changed our minds about how the project is distributed in systems. The decisions taken are:  
+    + The systems are 4: Server and 3 clients, each for the modules defined in previous meetings (Teaching Event Organizer, Event Attendee Module, Educational Atendee Event)  
+    + The functional grouping was also wrongly defined, as we joined together FRs from different modules. So we need to work with the FRs defined per system.  
+    + Different FRs from the same module have the same Use Case, so we have also put them together.  
+    + As the FRs has been modified, iterations must be too.  
+    + Each system must be a branch and, each of them needs to be split in several configuration branches: master, hotfixes, develop and feature.  
