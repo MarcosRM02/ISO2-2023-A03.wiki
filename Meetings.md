@@ -52,7 +52,7 @@ For the next meeting, the goals to achieve are:
        - Determine a planning for the team to follow in order to have the project scheduled.  
   
 ----  
-# Meeting #4 - 21/11/2023
+# Meeting #4 - 21/11/2023  
   This meeting has been made after Ismael's feedback, and it has had a duration of 3 hours. We have changed our minds about how the project is distributed in systems. The decisions taken are:  
     + The systems are 4: Server and 3 clients, each for the modules defined in previous meetings (Teaching Event Organizer, Event Attendee Module, Educational Atendee Event)  
     + The functional grouping was also wrongly defined, as we joined together FRs from different modules. So we need to work with the FRs defined per system.  
