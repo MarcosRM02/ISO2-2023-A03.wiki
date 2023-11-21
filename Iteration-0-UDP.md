@@ -19,31 +19,30 @@ So we have stablished three different modules used by the different types of use
 * Event Attendee Module -> Used by Event Attendees.
 * Educational Atendee Event Module -> Used by Event Managers.
 
-Each of those modules is going to have a set of **Functional Requirements**, which are:
+***
+## 2.1. Functional Requirements of Teaching Event Organizer System (S1):
+* S1.FR1 -> Handling event schedules
+* S1.FR2 -> Collect student attendance
+* S1.FR3 -> Generate certificates of attendance
+* S1.FR4 -> Launch and Manage surveys
+* S1.FR5 -> Manage queries
+***
+## 2.2. Functional Requirements of Event Attendee System (S2):
+* S2.FR6 -> Consult events
+* S2.FR7 -> Add events and Create alarms
+* S2.FR8 -> Register for a given event
+* S2.FR9 -> Evaluate an event
+* S2.FR10 -> Request a certificate of attendance
+* S2.FR11 -> Perform queries
+* S2.FR12 -> Request and Collect attendance
+***
+## 2.3. Functional Requirements of Educational Atendee Event System (S3):
+* S3.FR13 -> Assign students
+* S3.FR14 -> Assign teachers
+* S3.FR15 -> Generate reports of the organizational activity
+* S3.FR16 -> Generate reports on the attendance activity
+* S3.FR17 -> Generate reports on the results of quality surveys
 
-***
-## 2.1. Functional Requirements of Teaching Event Organizer Module:
-* FR1 -> Handling event schedules
-* FR2 -> Collect student attendance
-* FR3 -> Generate certificates of attendance
-* FR4 -> Launch and Manage surveys
-* FR5 -> Manage queries
-***
-## 2.2. Functional Requirements of Event Attendee Module:
-* FR6 -> Consult events
-* FR7 -> Add events and Create alarms
-* FR8 -> Register for a given event
-* FR9 -> Evaluate an event
-* FR10 -> Request a certificate of attendance
-* FR11 -> Perform queries
-* FR12 -> Request and Collect attendance
-***
-## 2.3. Functional Requirements of Educational Atendee Event Module:
-* FR13 -> Assign students
-* FR14 -> Assign teachers
-* FR15 -> Generate reports of the organizational activity
-* FR16 -> Generate reports on the attendance activity
-* FR17 -> Generate reports on the results of quality surveys
 ***
 ## 2.4. Grouping Functional Requirements:
 We have thought that it would be interseting to group the functional requirements that cover similar functionalities, in order to reduce the complexity the system.
@@ -76,12 +75,26 @@ We have thought that it would be interseting to group the functional requirement
 | FR9  | UC9  | 7        | 10        | Request a certificate of attendance |
 | FR11 | UC11 | 7        | 11        | Generate Reports                    |
 
-
-
-
-
-
-
+## 2.4. Mapping Functional Requirements
+| FR   | UC   | Priority | Iteration | Objective                                           |
+|------|------|----------|-----------|-----------------------------------------------------|
+| S1.FR1  | UC1  | 1        | 1         | Handling event schedules                            |
+| S1.FR2  | UC2  | 2        | 2         | Collect student attendance                          |
+| S3.FR13 | UC13 | 2        | 3         | Assign students                                     |
+| S3.FR14 | UC14 | 2        | 3         | Assign teachers                                     |
+| S2.FR8  | UC8  | 3        | 5         | Register for a given event                           |
+| S2.FR7  | UC7  | 4        | 4         | Add events and create alarms                         |
+| S1.FR3  | UC3  | 5        | 6         | Generate certificates of attendance                  |
+| S1.FR4  | UC4  | 5        | 7         | Launch and manage surveys                            |
+| S2.FR6  | UC6  | 5        | 8         | Consult events                                      |
+| S2.FR9  | UC9  | 5        | 9         | Evaluate an event                                   |
+| S1.FR5  | UC5  | 6        | 10        | Manage queries                                      |
+| S2.FR10 | UC10 | 6        | 11        | Request a certificate of attendance                 |
+| S2.FR11 | UC11 | 6        | 12        | Perform queries                                     |
+| S2.FR12 | UC12 | 7        | 13        | Request and collect attendance                      |
+| S3.FR15 | UC15 | 7        | 14        | Generate reports of the organizational activity    |
+| S3.FR16 | UC16 | 7        | 14        | Generate reports on the attendance activity         |
+| S3.FR17 | UC17 | 7        | 14        | Generate reports on the results of quality surveys  |
 
 
 
