@@ -82,8 +82,8 @@ We have thought that it would be interseting to group the functional requirement
 | S1.FR2  | UC2  | 2        | 2         | Collect student attendance                          |
 | S3.FR13 | UC13 | 2        | 3         | Assign students                                     |
 | S3.FR14 | UC14 | 2        | 3         | Assign teachers                                     |
-| S2.FR8  | UC8  | 3        | 5         | Register for a given event                           |
-| S2.FR7  | UC7  | 4        | 4         | Add events and create alarms                         |
+| S2.FR8  | UC8  | 3        | 4         | Register for a given event                           |
+| S2.FR7  | UC7  | 4        | 5         | Add events and create alarms                         |
 | S1.FR3  | UC3  | 5        | 6         | Generate certificates of attendance                  |
 | S1.FR4  | UC4  | 5        | 7         | Launch and manage surveys                            |
 | S2.FR6  | UC6  | 5        | 8         | Consult events                                      |
