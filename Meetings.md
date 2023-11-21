@@ -52,4 +52,5 @@ For the next meeting, the goals to achieve are:
        - Determine a planning for the team to follow in order to have the project scheduled.  
   
 ----  
+# Meeting #4: 21/11/2023
   
