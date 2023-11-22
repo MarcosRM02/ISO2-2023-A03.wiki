@@ -10,4 +10,7 @@ The Event Managers, must be able to:
 
 
 ## 2. ANALYSIS
-Done by Marcos, Manuel and Boran (22/11/2023)
+Done by Marcos, Manuel and Boran (22/11/2023)  
+
+![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/5c366857-eeb1-469d-97f0-a72d5a8af981)
+
