@@ -96,7 +96,35 @@ We have thought that it would be interseting to group the functional requirement
 | S3.FR16 | UC16 | 7        | 14        | Generate reports on the attendance activity         |
 | S3.FR17 | UC17 | 7        | 14        | Generate reports on the results of quality surveys  |
 
+## 3. Planning
+
+The planification goes as follows:
+
+<img width="741" alt="image" src="https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/a4eefb09-4467-4089-9ec3-256b13b187b9">
+<img width="1223" alt="image" src="https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/d2db03a1-7c44-4bc2-976f-7a6c1ec64c73">
+<img width="1197" alt="image" src="https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/28f5b014-01bb-42ef-9c4d-20a4ec71a159">
+<img width="1197" alt="image" src="https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/88641148-f04c-4dc3-8822-4acc8f270f92">
+<img width="939" alt="image" src="https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/ea665634-f95a-4198-b440-db94a14c194a">
+
+To get a clearer image from it, the next excel has been used:
+
+[planning_schedule.xlsx](https://github.com/MarcosRM02/ISO2-2023-A03/files/13438308/planning_schedule.xlsx)
 
 
+## 3.1 Budget
 
+We have estimated the total cost of the project by means of counting the hours needed for each every iteration. It has to be taken into account that the iteration 0 has a cost of 1000€ and the last one has a cost of 2000€. Furthermore, this is the cost per hour of each employee:
+* Requirement Managers: 100 €/hour
+* Analyst: 90 €/hour.
+* Designer: 60 €/hour.
+* Implementer: 30 €/hour.
+* Tester: 20 €/hour.
+
+The resultant table for the cost is the following:
+
+<img width="369" alt="image" src="https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/a326e762-518d-4d57-898a-b1395b0f2496">
+
+This leaves a total cost of: 33200€
+
+## 3.2 General diagrams
 
