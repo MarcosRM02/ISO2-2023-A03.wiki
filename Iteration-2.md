@@ -8,3 +8,5 @@ Done by Felipe and Alonso (22/11/2023).
 
 ## 2. ANALYSIS
 Done by Felipe and Alonso (22/11/2023).
+
+<img width="348" alt="image" src="https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/9b5373c0-cdfb-4340-9ccd-266e7ebbbaaa">
