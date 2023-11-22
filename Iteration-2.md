@@ -1,4 +1,4 @@
-Iteration 2 corresponds to use case 2, it is mapped to S1.FR2
+Iteration 2 corresponds to use case 2, it is mapped to S1.FR2 (Teaching Event Organizer System - Collect student attendance)
 
 
 ## 1. REQUIREMENTS
