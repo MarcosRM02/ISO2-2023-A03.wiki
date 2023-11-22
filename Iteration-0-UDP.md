@@ -128,3 +128,16 @@ This leaves a total cost of: 33200€
 
 ## 3.2 General diagrams
 
+Event Organizer System (S1):
+
+![WhatsApp Image 2023-11-22 at 12 13 45](https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/eb6340f9-bddd-4285-83f1-75948875619e)
+
+Event Attendee System (S2):
+
+![WhatsApp Image 2023-11-22 at 12 23 40](https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/d68c430b-aef5-49be-8104-02439a520817)
+
+Atendee Event System (S3):
+
+![WhatsApp Image 2023-11-22 at 12 31 08](https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/b2503bbf-69ce-4df7-8815-7480f0923d44)
+
+
