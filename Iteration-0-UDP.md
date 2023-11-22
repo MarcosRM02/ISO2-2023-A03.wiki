@@ -81,7 +81,7 @@ We have thought that it would be interseting to group the functional requirement
 | S1.FR1  | UC1  | 1        | 1         | Handling event schedules                            |
 | S1.FR2  | UC2  | 2        | 2         | Collect student attendance                          |
 | S3.FR13 | UC13 | 2        | 3         | Assign students                                     |
-| S3.FR14 | UC14 | 2        | 3         | Assign teachers                                     |
+| S3.FR14 | UC13 | 2        | 3         | Assign teachers                                     |
 | S2.FR8  | UC8  | 3        | 4         | Register for a given event                           |
 | S2.FR7  | UC7  | 4        | 5         | Add events and create alarms                         |
 | S1.FR3  | UC3  | 5        | 6         | Generate certificates of attendance                  |
@@ -92,9 +92,9 @@ We have thought that it would be interseting to group the functional requirement
 | S2.FR10 | UC10 | 6        | 11        | Request a certificate of attendance                 |
 | S2.FR11 | UC11 | 6        | 12        | Perform queries                                     |
 | S2.FR12 | UC12 | 7        | 13        | Request and collect attendance                      |
-| S3.FR15 | UC15 | 7        | 14        | Generate reports of the organizational activity    |
-| S3.FR16 | UC16 | 7        | 14        | Generate reports on the attendance activity         |
-| S3.FR17 | UC17 | 7        | 14        | Generate reports on the results of quality surveys  |
+| S3.FR15 | UC14 | 7        | 14        | Generate reports of the organizational activity    |
+| S3.FR16 | UC14 | 7        | 14        | Generate reports on the attendance activity         |
+| S3.FR17 | UC14 | 7        | 14        | Generate reports on the results of quality surveys  |
 
 ## 3. Planning
 
