@@ -1,0 +1,13 @@
+Iteration 3 corresponds to use cases 13 and 14, which are mapped to FR13 and FR14 respectively.
+
+## 1. REQUIREMENTS
+Done by Marcos, Manuel and Boran (22/11/2023)
+
+Thge Event Managers, must be able to:
+
+* S3.FR13 -> Assign students (UC13) 
+* S3.FR14 -> Assign teachers (UC14)
+
+
+## 2. ANALYSIS
+Done by Marcos, Manuel and Boran (22/11/2023)
