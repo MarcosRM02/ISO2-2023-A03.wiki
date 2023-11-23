@@ -100,18 +100,28 @@ We have thought that it would be interseting to group the functional requirement
 
 The planification goes as follows:
 
-<img width="741" alt="image" src="https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/a4eefb09-4467-4089-9ec3-256b13b187b9">
-<img width="1223" alt="image" src="https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/d2db03a1-7c44-4bc2-976f-7a6c1ec64c73">
-<img width="1197" alt="image" src="https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/28f5b014-01bb-42ef-9c4d-20a4ec71a159">
-<img width="1197" alt="image" src="https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/88641148-f04c-4dc3-8822-4acc8f270f92">
-<img width="939" alt="image" src="https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/ea665634-f95a-4198-b440-db94a14c194a">
+![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/72602215/8499ecab-27be-4766-9b89-9a8f733ab0e5)
+![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/72602215/69b0222a-71c5-4293-b97b-36a2a74cc37c)
 
 To get a clearer image from it, the next excel has been used:
 
 [planning_schedule.xlsx](https://github.com/MarcosRM02/ISO2-2023-A03/files/13438308/planning_schedule.xlsx)
 
+## 3.3 General diagrams
 
-## 3.1 Budget
+Event Organizer System (S1):
+
+![WhatsApp Image 2023-11-22 at 12 13 45](https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/eb6340f9-bddd-4285-83f1-75948875619e)
+
+Event Attendee System (S2):
+
+![WhatsApp Image 2023-11-22 at 12 23 40](https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/d68c430b-aef5-49be-8104-02439a520817)
+
+Atendee Event System (S3):
+
+![AA](https://github.com/MarcosRM02/ISO2-2023-A03/assets/72602215/fdc3da20-95bc-4875-a364-d7623dc6a24d)
+
+## 3.2 Budget
 
 We have estimated the total cost of the project by means of counting the hours needed for each every iteration. It has to be taken into account that the iteration 0 has a cost of 1000€ and the last one has a cost of 2000€. Furthermore, this is the cost per hour of each employee:
 * Requirement Managers: 100 €/hour
@@ -125,19 +135,5 @@ The resultant table for the cost is the following:
 <img width="369" alt="image" src="https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/a326e762-518d-4d57-898a-b1395b0f2496">
 
 This leaves a total cost of: 33200€
-
-## 3.2 General diagrams
-
-Event Organizer System (S1):
-
-![WhatsApp Image 2023-11-22 at 12 13 45](https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/eb6340f9-bddd-4285-83f1-75948875619e)
-
-Event Attendee System (S2):
-
-![WhatsApp Image 2023-11-22 at 12 23 40](https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/d68c430b-aef5-49be-8104-02439a520817)
-
-Atendee Event System (S3):
-
-![AA](https://github.com/MarcosRM02/ISO2-2023-A03/assets/72602215/fdc3da20-95bc-4875-a364-d7623dc6a24d)
 
 
