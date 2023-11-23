@@ -10,5 +10,5 @@ The semantic versioning we will use will ve v<Major.Minor.Patch>
 The branching in GitHub will be as follows:
 
 * We will have one branch _main_ that will contain the release versions
-* We will have one branch per iteration 
+* We will have one branch Client and one branch Server; the Client branch will contain different sub-branches regarding to the type of user
 * We will have one branch for testing the code
