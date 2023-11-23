@@ -9,4 +9,10 @@ Done by Carmen and Javier (22/11/2023).
   
 ![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146190037/2851c28d-6348-47ab-9785-5bde27f0ae4c)
 
+# 3. DESIGN
+Done by Marcos, Manuel and Boran (23/11/2023)
+
+![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/d0fb6fb2-66bd-49af-9043-00edee64e318)
+
+
 
