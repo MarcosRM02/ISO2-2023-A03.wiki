@@ -138,6 +138,6 @@ Event Attendee System (S2):
 
 Atendee Event System (S3):
 
-![WhatsApp Image 2023-11-22 at 12 31 08](https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/b2503bbf-69ce-4df7-8815-7480f0923d44)
+![AA](https://github.com/MarcosRM02/ISO2-2023-A03/assets/72602215/fdc3da20-95bc-4875-a364-d7623dc6a24d)
 
 
