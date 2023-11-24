@@ -102,6 +102,8 @@ The planification goes as follows:
 
 ![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/72602215/8499ecab-27be-4766-9b89-9a8f733ab0e5)
 ![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/72602215/69b0222a-71c5-4293-b97b-36a2a74cc37c)
+![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/08e832bf-2f2e-4a6d-a59c-c347b762fb6f)
+
 
 To get a clearer image from it, the next excel has been used:
 
@@ -111,15 +113,21 @@ To get a clearer image from it, the next excel has been used:
 
 Event Organizer System (S1):
 
-![WhatsApp Image 2023-11-22 at 12 13 45](https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/eb6340f9-bddd-4285-83f1-75948875619e)
+![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/14cd9b94-52a8-4894-b73a-43464ed02745)
 
 Event Attendee System (S2):
 
-![WhatsApp Image 2023-11-22 at 12 23 40](https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/d68c430b-aef5-49be-8104-02439a520817)
+![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/f99a6e2d-637f-4328-be2e-1fb023032635)
 
 Atendee Event System (S3):
 
-![AA](https://github.com/MarcosRM02/ISO2-2023-A03/assets/72602215/fdc3da20-95bc-4875-a364-d7623dc6a24d)
+![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/eee86641-a242-41e0-9955-a961be12685a)
+
+Server System (S4):  
+
+![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/4718ecab-05f1-4bdc-8e5a-733e34bb24de)
+
+
 
 ## 5. Budget
 
