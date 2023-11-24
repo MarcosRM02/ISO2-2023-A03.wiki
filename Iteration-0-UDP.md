@@ -141,8 +141,8 @@ We have estimated the total cost of the project by means of counting the hours n
 
 The resultant table for the cost is the following:
 
-<img width="369" alt="image" src="https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/a326e762-518d-4d57-898a-b1395b0f2496">
+![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/3d2c877f-13f0-49ad-b1a3-6992eba56183)
 
-This leaves a total cost of: 33200€
+This leaves a total cost of: 45120€
 
 
