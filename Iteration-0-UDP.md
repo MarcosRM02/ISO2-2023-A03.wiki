@@ -108,7 +108,7 @@ We have orginize our project by iterations. The planification goes as follows:
 
 To get a clearer image from it, the next excel has been used:
 
-[planning_schedule.xlsx](https://github.com/MarcosRM02/ISO2-2023-A03/files/13438308/planning_schedule.xlsx)
+[planning_schedule.xlsx](https://github.com/MarcosRM02/ISO2-2023-A03/files/13461177/planning_schedule.xlsx)
 
 ## 4. General diagrams
 
