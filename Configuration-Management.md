@@ -26,7 +26,7 @@ The semantic versioning we will use will be `(Major.Minor.Patch)`
 
 **NOTE:** This semantic versioning is going to be used in both, code development and diagrams development.
 
-## 3. Release
+## 3. Release Plan
 
 * **Alpha Release:** will be a first approach to the final product that is realeased for the testers in order to find mistakes.
 * **Beta Release:** is going to be a new version of the final product in which the mistakes detected by testers on the alpha version are corrected. Another group of testers are going to make sure that is all  fixed.
