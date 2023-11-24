@@ -107,7 +107,7 @@ To get a clearer image from it, the next excel has been used:
 
 [planning_schedule.xlsx](https://github.com/MarcosRM02/ISO2-2023-A03/files/13438308/planning_schedule.xlsx)
 
-## 3.3 General diagrams
+## 4. General diagrams
 
 Event Organizer System (S1):
 
@@ -121,7 +121,7 @@ Atendee Event System (S3):
 
 ![AA](https://github.com/MarcosRM02/ISO2-2023-A03/assets/72602215/fdc3da20-95bc-4875-a364-d7623dc6a24d)
 
-## 3.2 Budget
+## 5. Budget
 
 We have estimated the total cost of the project by means of counting the hours needed for each every iteration. It has to be taken into account that the iteration 0 has a cost of 1000€ and the last one has a cost of 2000€. Furthermore, this is the cost per hour of each employee:
 * Requirement Managers: 100 €/hour
