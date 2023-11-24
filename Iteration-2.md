@@ -9,7 +9,7 @@ Done by Felipe and Alonso (22/11/2023).
 ## 2. ANALYSIS
 Done by Felipe and Alonso (22/11/2023).
 
-<img width="648" alt="image" src="https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/9c08a7d5-1a5d-4686-a5e2-e0ff46c2cf07">
+<img width="577" alt="image" src="https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/e6e1ed51-80e2-4c8a-97cc-41ba022a620a">
 
 ## 3.DESIGN
 Done by Carmen and Javier (23/11/2023).
