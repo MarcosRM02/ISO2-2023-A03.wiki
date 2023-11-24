@@ -1,11 +1,11 @@
-# 1. Groups of Job
+## 1. Groups of Job
 We have decided to dived ourselves in three gorups in order to work in a faster and easier way.
 The groups are the following:
 * Carmen and Javier
 * Felipe and Alonso
 * Boran, Manuel and Marcos 
 
-# 2. Functional Requirements
+## 2. Functional Requirements
 
 After analyzing the statement of the proyect, we have conclude that the system has three different actors:
 
@@ -15,9 +15,9 @@ After analyzing the statement of the proyect, we have conclude that the system h
 
 So we have stablished three different modules used by the different types of users:
 
-* Teaching Event Organizer Module -> Used by Event Organizers.
-* Event Attendee Module -> Used by Event Attendees.
-* Educational Atendee Event Module -> Used by Event Managers.
+* Teaching Event Organizer System (S1) -> Used by Event Organizers.
+* Event Attendee System (S2) -> Used by Event Attendees.
+* Educational Atendee Event System (S3) -> Used by Event Managers.
 
 ***
 ## 2.1. Functional Requirements of Teaching Event Organizer System (S1):
@@ -43,37 +43,38 @@ So we have stablished three different modules used by the different types of use
 * S3.FR16 -> Generate reports on the attendance activity
 * S3.FR17 -> Generate reports on the results of quality surveys
 
-***
-## 2.4. Grouping Functional Requirements:
-We have thought that it would be interseting to group the functional requirements that cover similar functionalities, in order to reduce the complexity the system.
+> ***
+> ## 2.4. Grouping Functional Requirements:
+> We have thought that it would be interseting to group the functional requirements that cover similar functionalities, in order to reduce the complexity the system.
 
-* FR1 -> Handling event schedules                               
-* FR2 -> Collect student attendance 
-* FR3 -> Generate certificates of attendance 
-* FR4 -> Launch and Manage surveys 
-* FR5 -> Queries 
-* FR6 -> Consult events 
-* FR7 -> Register for a given event 
-* FR8 -> Evaluate an event 
-* FR9 -> Request a certificate of attendance 
-* FR10 -> Assign Users to an Activity
-* FR11 -> Genrate Reports
-***
-## 2.5. Mapping Functional Requirements
+> * FR1 -> Handling event schedules                               
+> * FR2 -> Collect student attendance 
+> * FR3 -> Generate certificates of attendance 
+> * FR4 -> Launch and Manage surveys 
+> * FR5 -> Queries 
+> * FR6 -> Consult events 
+> * FR7 -> Register for a given event 
+> * FR8 -> Evaluate an event 
+> * FR9 -> Request a certificate of attendance 
+> * FR10 -> Assign Users to an Activity
+> * FR11 -> Genrate Reports
+> ***
+> ## 2.5. Mapping Functional Requirements
 
-| FR   | UC   | Priority | Iteration | Objective                           |
-|------|------|----------|-----------|-------------------------------------|
-| FR1  | UC1  | 1        | 1         | Handling event schedules            |
-| FR5  | UC5  | 2        | 2         | Queries                             |
-| FR6  | UC6  | 3        | 3         | Consult events                      |
-| FR7  | UC7  | 3        | 4         | Register for a given event          |
-| FR10 | UC10 | 4        | 5         | Assign Users to an Activity         |
-| FR2  | UC2  | 5        | 6         | Collect student attendance          |
-| FR3  | UC3  | 6        | 7         | Generate certificates of attendance |
-| FR4  | UC4  | 6        | 8         | Launch and Manage surveys           |
-| FR8  | UC8  | 7        | 9         | Evaluate an event                   |
-| FR9  | UC9  | 7        | 10        | Request a certificate of attendance |
-| FR11 | UC11 | 7        | 11        | Generate Reports                    |
+> | FR   | UC   | Priority | Iteration | Objective                           |
+> |------|------|----------|-----------|-------------------------------------|
+> | FR1  | UC1  | 1        | 1         | Handling event schedules            |
+> | FR5  | UC5  | 2        | 2         | Queries                             |
+> | FR6  | UC6  | 3        | 3         | Consult events                      |
+> | FR7  | UC7  | 3        | 4         | Register for a given event          |
+> | FR10 | UC10 | 4        | 5         | Assign Users to an Activity         |
+> | FR2  | UC2  | 5        | 6         | Collect student attendance          |
+> | FR3  | UC3  | 6        | 7         | Generate certificates of attendance |
+> | FR4  | UC4  | 6        | 8         | Launch and Manage surveys           |
+> | FR8  | UC8  | 7        | 9         | Evaluate an event                   |
+> | FR9  | UC9  | 7        | 10        | Request a certificate of attendance |
+> | FR11 | UC11 | 7        | 11        | Generate Reports                    |
+> ***
 
 ## 2.4. Mapping Functional Requirements
 | FR   | UC   | Priority | Iteration | Objective                                           |
@@ -98,7 +99,7 @@ We have thought that it would be interseting to group the functional requirement
 
 ## 3. Planning
 
-The planification goes as follows:
+We have orginize our project by iterations. The planification goes as follows:
 
 ![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/72602215/8499ecab-27be-4766-9b89-9a8f733ab0e5)
 ![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/72602215/69b0222a-71c5-4293-b97b-36a2a74cc37c)
