@@ -21,5 +21,4 @@ Done by Carmen and Javier (23/11/2023).
 Done by Marcos, Manuel and Boran (24/11/2023)
 
 ## 5. TESTING
-Expected by Felipe and Alonso (27/11/2023).
-(Not yet implemented due to missing knowledge).
+Expected by Felipe and Alonso (27/11/2023) (NOTE: not yet implemented due to missing knowledge).
