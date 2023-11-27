@@ -21,3 +21,6 @@ Done by Felipe and Alonso (23/11/2023)
 
 ## 4. CODING
 Done by Carmen and Javier (24/11/2023).
+
+## 5. TESTING
+Not implemented yet because we need some feedback
