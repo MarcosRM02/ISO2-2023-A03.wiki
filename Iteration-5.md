@@ -1,0 +1,11 @@
+Iteration 5 corresponds to use case 7, it is mapped to S2.FR7 (Event Attendee System - Add events and Create alarms)
+
+## 1.REQUIREMENTS
+Done by Felipe and Alonso (28/11/2023)
+
+* S2.FR7 -> Add events and Create alarms
+
+## 2.ANALYSIS
+Done by Felipe and Alonso (28/11/2023)
+
+![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/92087839/a8565703-b6d0-45e9-a4a0-91531b66529e)
