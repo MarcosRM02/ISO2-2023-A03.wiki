@@ -13,3 +13,10 @@ The Event Attendee System, must be able to:
 Done by Javier and Carmen (28/11/2023)
   
 ![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146190037/fc5efc48-4e3f-4d9c-8005-baed8a1356ea)
+
+## 3. DESIGN
+Done by Marcos, Manuel and Boran (29/11/2023)
+
+![It4_Class_Diagram](https://github.com/MarcosRM02/ISO2-2023-A03/assets/72602215/c1ac1aa7-a5d9-4052-be92-2082b577b2d7)
+
+
