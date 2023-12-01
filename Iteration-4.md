@@ -21,3 +21,6 @@ Done by Marcos, Manuel and Boran (29/11/2023)
 
 ## 4. CODING
 First version V1.0.0 uploaded and done by Felipe and Alonso (30/11/2023).
+  
+## 5. TESTING
+Expected by Javier and Carmen (01/12/2023) (NOTE: not yet implemented due to missing knowledge).
