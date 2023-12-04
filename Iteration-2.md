@@ -1,4 +1,4 @@
-Iteration 2 corresponds to use case 2, it is mapped to S1.FR2 (Teaching Event Organizer System - Collect student attendance)
+Iteration 2 corresponds to use case 2, it is mapped to S1.FR2 (Teaching Event Organizer System - Collect student attendance). Once an event is handled, event organizers must be able to collect the student attendance for a given event.
 
 
 ## 1. REQUIREMENTS
