@@ -1,4 +1,4 @@
-Iteration 6 corresponds to use case 3, it is mapped to S1.FR3 (Teaching Event Organizer System - Generate certificates of attendance)
+Iteration 6 corresponds to use case 3, it is mapped to S1.FR3 (Teaching Event Organizer System - Generate certificates of attendance). Once the event has finished, event organizers must be able to generate certificates of attendance for that event.
 
 ## 1.REQUIREMENTS
 Done by Marcos, Manuel and Boran
