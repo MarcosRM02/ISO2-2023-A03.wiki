@@ -15,7 +15,7 @@ Done by Felipe and Alonso (22/11/2023).
 Done by Carmen and Javier (23/11/2023).
 
   
-![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/100302751/bd7e9696-0167-44a6-af47-e0c3ad439328)
+![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/1cf1f6cd-529e-4193-b7c9-5df8436ce717)
 
 ## 4. CODING
 Done by Marcos, Manuel and Boran (24/11/2023)
