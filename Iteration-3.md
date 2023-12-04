@@ -1,4 +1,4 @@
-Iteration 3 corresponds to use cases 13, which are mapped to FR13 and FR14 respectively.
+Iteration 3 corresponds to use cases 13, which are mapped to S3.FR13 and S3.FR14 respectively. Once the events are handled, and the student attendance is collected for that event, event managers must be able to assign students and teachers to that event.
 
 ## 1. REQUIREMENTS
 Done by Marcos, Manuel and Boran (22/11/2023)
