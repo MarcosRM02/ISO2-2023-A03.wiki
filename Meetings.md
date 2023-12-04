@@ -59,3 +59,10 @@ For the next meeting, the goals to achieve are:
    + Different FRs from the same module have the same Use Case, so we have also put them together.  
    + As the FRs has been modified, iterations must be too.  
    + Each system must be a branch and, each of them needs to be split in several configuration branches: master, hotfixes, develop and feature.  
+  
+----
+# Meeting #5 - 29/11/2023
+  This meeting has lasted 15 minutes. The way of doing the design diagrams has been discussed. At first, we were designing them independently of each others. The decision taken is:
+    + The diagrams will be independently between systems. However, the ones belonging to the same system will be done incrementally. 
+  
+----
