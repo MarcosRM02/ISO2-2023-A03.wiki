@@ -1,4 +1,4 @@
-Iteration 4 corresponds to use case 8, which is mapped to FR8 (System 2).
+Iteration 4 corresponds to use case 8, which is mapped to FR8 (System 2). As the functionality of assign members to a event is done, now event attendees can register to a given event.
   
 ## 1. REQUIREMENTS
 Done by Javier and Carmen (28/11/2023)
