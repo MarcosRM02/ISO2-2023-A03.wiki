@@ -2,7 +2,7 @@ Iteration 1 corresponds to the UC1 and the FR1. Before any operation can be done
 
 # 1. REQUERIMENTS
 Done by Carmen and Javier (22/11/2023).  
-S1.FR1 -> Handling event schedules
+S1.FR1 -> Handling event schedules: It must be possible to adding, editing, deleting, and displaying information about event schedules and planning them.  
 
 # 2. ANALYSIS
 Done by Carmen and Javier (22/11/2023).  
