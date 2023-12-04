@@ -62,7 +62,11 @@ For the next meeting, the goals to achieve are:
   
 ----
 # Meeting #5 - 29/11/2023
-  This meeting has lasted 15 minutes. The way of doing the design diagrams has been discussed. At first, we were designing them independently of each others. The decision taken is:
+  This meeting has lasted 15 minutes. The way of doing the class diagrams has been discussed. At first, we were designing them independently of each others. The decision taken is:
     + The diagrams will be independently between systems. However, the ones belonging to the same system will be done incrementally. 
   
 ----
+  
+# Meeting #6 - 04/12/2023
+  The duration of the meeting is approximately 20 minutes. It has also revolved around how to do the class diagrams at the Design Phase. We have agreed that:
+    + The domain of the server and the domain of the system will be split up in two different .vpp files. 
