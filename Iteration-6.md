@@ -14,6 +14,6 @@ Done by Marcos, Manuel and Boran (28/11/2023)
 
 Done by Felipe and Alonso (29/11/2023).
 
-![Untitled](https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/c97c0183-1bb3-457a-b462-995e13097cd1)
+![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/76e551c7-d66e-43c0-9f19-a96c8bd00950)
 
 
