@@ -1,4 +1,4 @@
-Iteration 5 corresponds to use case 7, it is mapped to S2.FR7 (Event Attendee System - Add events and Create alarms)
+Iteration 5 corresponds to use case 7, it is mapped to S2.FR7 (Event Attendee System - Add events and Create alarms). Each event attendee, once it has registered to a event, can add it to his/her calendar and create an alarm for that event.
 
 ## 1.REQUIREMENTS
 Done by Felipe and Alonso (28/11/2023)
