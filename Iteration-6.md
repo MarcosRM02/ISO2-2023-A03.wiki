@@ -3,7 +3,8 @@ Iteration 6 corresponds to use case 3, it is mapped to S1.FR3 (Teaching Event Or
 ## 1.REQUIREMENTS
 Done by Marcos, Manuel and Boran
 
-* S1.FR3 -> Generate certificates of attendance
+* S1.FR3 -> Generate certificates of attendance  
+The certificate is a PDF that contains the data about the even, the teacher (who must also sign it up) and the student. This document will bestored and showed in teacher's and student's personal space.
 
 ## 2.ANALYSIS
 Done by Marcos, Manuel and Boran (28/11/2023)
