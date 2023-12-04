@@ -11,7 +11,7 @@ Done by Carmen and Javier (22/11/2023).
 
 # 3. DESIGN
 Done by Marcos, Manuel and Boran (23/11/2023)
-![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/09f2132d-423b-4857-bb31-3ccec590190a)
+![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/3d4f831c-e922-49b1-b9ba-fd47a325c089)
   
 # 4. IMPLEMENTATION
 Done by Felipe and Alonso (24/11/2023)
