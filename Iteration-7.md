@@ -14,7 +14,10 @@ Done by Marcos, Manuel and Boran (5/12/2023)
 
 By this iteration ahead, we implement this new way of implementing th diagrams, given that the errors discovered at last meeting, and the new way of implementing it. We don´t change it on the rest of iterations, because we don´t have enough time
 
-Client S1:
+Client S1:  
+
 ![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/2841afc6-45ac-47da-874c-559b8954c975)
-Server:
+
+Server:  
+
 ![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/1d45af83-45e5-4915-8226-5170bb4bdc16)
