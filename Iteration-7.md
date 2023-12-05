@@ -16,7 +16,7 @@ By this iteration ahead, we implement this new way of implementing th diagrams, 
 
 Client S1:  
 
-![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/2841afc6-45ac-47da-874c-559b8954c975)
+![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/885996a8-844d-4496-be4e-6dd678c92ef4)
 
 Server:  
 
