@@ -16,7 +16,9 @@ Done by Marcos, Manuel and Boran (04/12/2023)
 Done by Felipe and Alonso (05/12/2023)
 
 Client:
+
 ![Imagen Cliente](https://github.com/MarcosRM02/ISO2-2023-A03/assets/92087839/bf1dbfe9-3707-4144-8953-2a3359cc9b10)
 
 Server:
+
 ![Imagen Servidor](https://github.com/MarcosRM02/ISO2-2023-A03/assets/92087839/6ca949ea-21f1-4278-beda-7f126615c8f2)
