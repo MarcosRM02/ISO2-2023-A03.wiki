@@ -70,3 +70,12 @@ For the next meeting, the goals to achieve are:
 # Meeting #6 - 04/12/2023
   The duration of the meeting is approximately 20 minutes. It has also revolved around how to do the class diagrams at the Design Phase. We have agreed that:
 * The domain of the server and the domain of the system will be split up in two different .vpp files. 
+
+----
+
+# Meeting #7 - 05/12/2023
+  The duration of the meeting is approximately 1 hour and 30 minutes. This meeting was mainly focused on changing the approach on developing code:
+* The code was not being properly developed, there was no pom file nor use of maven for each project on each system.
+* The branches that contain code have been re-developed due to what was previously mentioned.
+* Each system now contains a component which represents the three packages from it: Persistence, Domain and Presentation. This was done via a maven module.
+* We noticed that previous commits might not be visible. Eclipse IDE seems to have removed them when pushing the new code to the corresponding branch.
