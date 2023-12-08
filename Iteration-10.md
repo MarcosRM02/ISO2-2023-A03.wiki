@@ -7,5 +7,6 @@ Teachers can create lists of the students that went to an event, or events gone 
 
 ## 2. Analysis
 Done by Javier and Carmen (8/12/2023)  
+  
 ![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146190037/ad9e531f-edc3-4940-8f3f-6e91e1d56782)
   
