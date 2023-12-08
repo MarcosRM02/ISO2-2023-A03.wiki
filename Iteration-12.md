@@ -8,3 +8,5 @@ S2.FR11 -> Perform Queries
 
 ## 2. ANALYSIS
 Done by Marcos, Manuel and Boran (08/12/2023)
+
+![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/aa7cfb0d-c502-4926-ac37-5abbca35b206)
