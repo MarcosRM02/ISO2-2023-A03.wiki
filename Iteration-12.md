@@ -13,3 +13,5 @@ Done by Marcos, Manuel and Boran (08/12/2023)
 
 # 3. DESIGN
 Done by Felipe and Alonso (11/12/2023)
+
+<img width="717" alt="image" src="https://github.com/MarcosRM02/ISO2-2023-A03/assets/100356318/5ff8417e-e126-472c-bd21-cbc7aee94ff0">
