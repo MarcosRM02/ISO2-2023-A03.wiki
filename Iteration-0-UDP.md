@@ -126,7 +126,7 @@ Atendee Event System (S3):
 
 Server System (S4):  
 
-![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/4718ecab-05f1-4bdc-8e5a-733e34bb24de)
+![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/ac21ba5f-18ae-44fb-bf55-195760c3b2ef)
 
 
 
