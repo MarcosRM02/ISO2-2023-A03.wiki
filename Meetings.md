@@ -69,7 +69,7 @@ For the next meeting, the goals to achieve are:
   
 # Meeting #6 - 04/12/2023
   The duration of the meeting is approximately 20 minutes. It has also revolved around how to do the class diagrams at the Design Phase. We have agreed that:
-* The domain of the server and the domain of the system will be split up in two different .vpp files. 
+* The domain of the server and the domain of the system will be split up in but still inside the same .vpp file. 
 
 ----
 
