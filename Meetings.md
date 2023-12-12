@@ -34,7 +34,7 @@ Attendance:
 ----  
   
 # Meeting #2 - 13/11/2023 
-It has had a duration of an hour and a half. The decisions taken are:
+It has had a duration of an hour and a half. Cenk has left the group and Alonso has joined up. The decisions taken are:
   1. Reorganizing working groups:
      + Carmen and Javier
      + Felipe and Alonso
