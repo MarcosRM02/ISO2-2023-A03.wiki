@@ -20,4 +20,9 @@ Client:
 Server:  
 ![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/100302751/8fd44df8-e019-4309-82a6-1af34bcbb038)
 
+# 4. IMPLEMENTATION
+
+
+# 5. TESTING
+Done by Felipe and Alonso (12/12/2023)
 
