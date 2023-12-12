@@ -24,5 +24,5 @@ Server:
 
 
 # 5. TESTING
-Done by Felipe and Alonso (12/12/2023)
+Expected by Felipe and Alonso (12/12/2023) (NOTE: not yet implemented due to missing knowledge).
 
