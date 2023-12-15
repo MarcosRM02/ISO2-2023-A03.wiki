@@ -152,3 +152,22 @@ Attendance:
 * Boran
 * Carmen
   
+----
+  
+# Meeting #8 - 11/12/2023
+  
+This meeting has lasted an hour and a half. We have taken some relevant decisions:
+* The development of the iterations is stopped.  
+* We are going to focus on doing the testing and the release plan.  
+* If we have some time left, then we will resume the development of the iterations.  
+  
+  
+Attendance:
+* Felipe
+* Javier
+* Alonso
+* Marcos
+* Manuel
+* Boran
+* Carmen
+  
