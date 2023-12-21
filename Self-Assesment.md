@@ -17,7 +17,7 @@ Working on this software engineering project has been a really positive experien
 
 What I found most valuable, though, was the collaborative aspect of the project. Working with the team to integrate different software components and ensuring that everything flowed smoothly required effective communication and teamwork. Overall, this project has deepened my understanding of software engineering principles and the consistency one must have in order to get meaningful results. It's been a solid learning experience, and I really do think it can be used in the near future, when we get closer to enterprises in real environments.
 
-I could say with confidence that after all the work that can be appreciated to through every commit, we deserve no less than a seven in our mark. I truly think so. And this goes for every single member that has been involved on the project. Specially Marcos, our leader. If it wasn't for him, getting to
+I could say with confidence that after all the work that can be appreciated through every commit, we deserve no less than a seven in our mark. I truly think so. And this goes for every single member that has been involved on the project. Specially Marcos, our leader. If it wasn't for him, getting to
 where we are at wouldn't have been possible.
 
 ## Manuel Avilés Rodríguez
