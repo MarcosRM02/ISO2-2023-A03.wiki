@@ -13,7 +13,7 @@ To end up, I believe that my skills as a Software engineer are now on a new leve
 ## Alonso Crespo Fernández
 ## Felipe Alcázar Gómez
 
-Working on this software engineering project has been a really positive experience for me. Implementing solutions for complex problems has been both challenging and rewarding.
+Working on this software engineering project has been a really positive experience for me. Implementing solutions in a totally unknown way such as UDP has been both challenging and rewarding.
 
 What I found most valuable, though, was the collaborative aspect of the project. Working with the team to integrate different software components and ensuring that everything flowed smoothly required effective communication and teamwork. Overall, this project has deepened my understanding of software engineering principles and the consistency one must have in order to get meaningful results. It's been a solid learning experience, and I really do think it can be used in the near future, when we get closer to enterprises in real environments.
 
