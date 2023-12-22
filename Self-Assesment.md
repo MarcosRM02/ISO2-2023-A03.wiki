@@ -1,5 +1,11 @@
 # General Opinion
+In a more objective way, the given lessons and the proposed project for the lab part was really interesting.
 
+Working in a different way as we were used to was challenging at the beggining, because we didn't knew how to organize us, how to organize the project, etc... But once we managed the organization of the groups and the organization of the project, and once we defined the structure of the project, working on it was way easier than on previous in-group projects we had. 
+
+In our opinion, we deserve a 7. This can be justified by the improvement we had in the iterations, as we started with problems in all the aspects, such as the planification (we started really late), the diagrams (we didn't realize the paradigm Client-Server), and the code itself (as we didn't knew how to manage with Maven). But those improvements can be seen along the iterations, and also are reflected on the Wiki. 
+
+We think we have learned a lot on how to manage and work on a project in a more realistic way, as if we were in a company. 
 # Personal Opinion
 
 ## Carmen Cabañas Bógalo
@@ -26,6 +32,8 @@ In my opinion, the project was really interesting to develop for a couple of thi
 Firstly, I want to focus on how I felt during the lab sessions and the lab development. At the very beggining I was a bit scared, because it was a new year and I didn't know anyone. I got randomly assigned to this group, but luckily for me, they are such a good group, in a personal and professional way. I want to thank to every of them for the kindness and the good work :).
 
 Secondly and focusing on the lab work and development purely, I was a bit lost because I'm not an ISO guy, and the idea of developing a project without emphazising on the code was totally new for me. Also, I think that we 'waste' (it's not time wasted because we learned how to do it properly) time on the iteration 0 and the organization of the work. After that, all the work slide really well. 
+
+Regarding the ISO2 subject, I found it really interesting (that's strange because I'm a coding guy and not really theory guy), but our professor Ismael kept me interested on the subject.
 
 Just to finish, I want to say that I learned a lot on how to work on a project, and how to work in a organized way in a group. In my personal opinion, the approach of 'setting us free' and then correct us is pretty good, but also I think that it will be better to give some feedback earlier in the time :).
 ## Boran Demir
