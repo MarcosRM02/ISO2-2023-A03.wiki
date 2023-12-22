@@ -15,7 +15,13 @@ Focusing on the work, I think we lasted so much in the iteration 0, as we had to
 
 To end up, I believe that my skills as a Software engineer are now on a new level. I have learned how relevant is having a well-structured, transparent complete and real but also flexible and adaptable planning of the project. What I mean is that, as possible, we must try to follow it, however there could be some troubles during the project fulfillment that can affect to it, so the planning must be flexible enough to be able to adapt to the changes. Moreover, I have understood better the topics of the subject by applying and "suffering" them (as we have to tackle every complex part of each) at an incremental and iterative way, which is a pattern of working that I had not followed before. If I had to highlight something I've learned from this job, it's the true importance of having good communication with your peers, enabling the project to move forward smoothly. Effective communication ensures clarity in tasks, enhances problem-solving, and decreases misunderstandings that can badly affect project progress. Furthermore, being able to share ideas, concerns, and progress updates among team members significantly contributes to a project's success by promoting a cohesive and supportive working atmosphere.  
 
-## Javier Alemany Abril
+## Javier Alemany Abril   
+The development of this project has been a complete learning experience. Despite the initial challenges that seemed overwhelming, our team demonstrated an impressive ability to get over different obstacles through a solid organization and commitment from each member.   
+  
+Throughout the process, we had some difficulties in rectifying errors and readjusting the planning to stay on course, which strengthened our ability to adapt to every situation we could face. Also, I think regular meetings played a crucial role in allowing us to finalize changes and move the project forward effectively. Furthermore, I'd like to highlight our decision to organize the project development into sub-teams. This approach allowed us to tackle larger issues by breaking them into smaller and manageable pieces. This organization made address challenges in a more structured manner and consequently, advance with greater ease in the project's development.  
+ 
+For me, this course project has represented much more than the development of technical skills, it has been a very important lesson in fundamental values for teamwork. I am convinced that the skills learned will be an indispensable tool in our professional future. I want to emphasize again that working with this team has been a privilege, as everyone demonstrated exemplary commitment, creating a collaborative working environment, that led us to finish this project in a proper way.
+
 ## Alonso Crespo Fernández
 ## Felipe Alcázar Gómez
 
