@@ -23,6 +23,13 @@ Throughout the process, we had some difficulties in rectifying errors and readju
 For me, this course project has represented much more than the development of technical skills, it has been a very important lesson in fundamental values for teamwork. I am convinced that the skills learned will be an indispensable tool in our professional future. I want to emphasize again that working with this team has been a privilege, as everyone demonstrated exemplary commitment, creating a collaborative working environment, that led us to finish this project in a proper way.
 
 ## Alonso Crespo Fernández
+
+For me, working in this project has been a completely challenging experience. I found a new form of developing a software, and also having to do it in English, what was at first, a shock for me. Otherwise, i found a group made of great people that welcome me, what made me feel very confortable.
+
+Talking about the project, it has been a 3-months work in which we made a lot of mistakes and problems. We had problems with the iteration 0, as we had to work in a way that we never had been working, including doing the planification of all the project and coordinate us to do the development on time. Thankfully, we learned about our own errors and we pushed it forward, fixing what we made wrong and including better practices, in order to follow the instructions of the professor.
+
+At the end, it has been a challenge, but also a enriching experience, in which i discover new forms of working and i improve the forms that i have learned before (also i improve my english). As a group, we has been working very well with a very communicative flow, what i thank a lot. Despite of our errors, we deserve, at least, a seven in our mark. We made a lot of mistakes, but we also found how to solve it really well, and also in time, what is a point to take into account. I wish best wishes to everyone of the group, and i look forward to working with them again.
+
 ## Felipe Alcázar Gómez
 
 Working on this software engineering project has been a really positive experience for me. Implementing solutions in a totally unknown way such as UDP has been both challenging and rewarding.
