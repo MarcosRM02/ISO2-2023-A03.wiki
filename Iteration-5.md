@@ -15,7 +15,7 @@ Done by Carmen and Javier (29/11/2023)
 
 ![image](https://github.com/MarcosRM02/ISO2-2023-A03/assets/146189820/1898f8c2-4964-4572-ae3a-61c053fcecb8)
 
-## 4. CODING
+## 4. IMPLEMENTATION
 Done by Marcos, Manuel and Boran (30/11/2023)
 
 ## 5. TESTING
