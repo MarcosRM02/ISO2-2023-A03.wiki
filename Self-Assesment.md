@@ -21,5 +21,12 @@ I could say with confidence that after all the work that can be appreciated thro
 where we are at wouldn't have been possible.
 
 ## Manuel Avilés Rodríguez
+In my opinion, the project was really interesting to develop for a couple of things.
+
+Firstly, I want to focus on how I felt during the lab sessions and the lab development. At the very beggining I was a bit scared, because it was a new year and I didn't know anyone. I got randomly assigned to this group, but luckily for me, they are such a good group, in a personal and professional way. I want to thank to every of them for the kindness and the good work :).
+
+Secondly and focusing on the lab work and development purely, I was a bit lost because I'm not an ISO guy, and the idea of developing a project without emphazising on the code was totally new for me. Also, I think that we 'waste' (it's not time wasted because we learned how to do it properly) time on the iteration 0 and the organization of the work. After that, all the work slide really well. 
+
+Just to finish, I want to say that I learned a lot on how to work on a project, and how to work in a organized way in a group. In my personal opinion, the approach of 'setting us free' and then correct us is pretty good, but also I think that it will be better to give some feedback earlier in the time :).
 ## Boran Demir
 ## Marcos Redondo Madruga
