@@ -31,13 +31,14 @@ Just to finish, I want to say that I learned a lot on how to work on a project, 
 ## Boran Demir
 ## Marcos Redondo Madruga
 
-From my perspective, this has been a very valuable learning experience. Although it has cost me sleep on more than one occasion throughout the semester and has been a significant source of stress, I believe it has been one of the projects in my academic career that will serve me the most in the long run. It has taught me to work better in a team (though my teammates deserve credit for their substantial work and effort, as they are truly amazing individuals), to better organize my projects, and to face frustration more effectively when things don't go well or when we receive less-than-positive feedback during meetings with the boss (Ismael).
+From my point of view, this has been a very valuable learning experience. Although it has cost me sleep on more than one occasion throughout the semester and has been a significant source of stress, I believe it has been one of the projects in my academic career that will serve me the most in the long run. It has taught me to work better in a team (though my teammates deserve credit for their substantial work and effort, as they are truly amazing individuals), to better organize my projects, and to face frustration more effectively when things don't go well or when we receive less-than-positive feedback during meetings with the boss (Ismael).
 
 To improve the course, as I've mentioned in class, I believe there should be a deeper focus on the use of git, GitHub, and Maven. Additionally, introducing some theoretical concepts earlier on could be beneficial for the initial project planning.
 
-As a conclusion to this project, I would like to express my gratitude to Ismael, our practical and theoretical instructor. He has made a great effort to instill in us the correct way of doing things and has imparted valuable values that are often overlooked. It's not a bad thing to be reminded of them more frequently. Thank you very much, and I believe the effort you've put in has not been in vain, at least in my case.
+As a conclusion to this project, I would like to express my gratitude to Ismael, our practical and theoretical instructor. He has made a great effort to inculcate in us the correct way of doing things and has imparted valuable values that are often overlooked. It's not a bad thing to be reminded of them more frequently. Thank you very much, and I believe the effort you've put in has not been in vain, at least in my case.
 
 ## For Future Srudents
 
-
-My recommendation for future students is not to get frustrated, as emphasized at the beginning of the project. The important thing is to make mistakes and learn from them to truly understand this working model. It's crucial to strictly follow the guidelines provided by the professors, especially when given a three-month timeframe for project completion.
+Our recommendation for future students are: 
+* Not to get frustrated, as emphasized at the beginning of the project. The important thing is to make mistakes and learn from them to truly understand this working model. 
+* It's crucial to strictly follow the guidelines provided by the professors, especially when given a three-month timeframe for project completion.
