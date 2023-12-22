@@ -43,6 +43,14 @@ Regarding the ISO2 subject, I found it really interesting (that's strange becaus
 
 Just to finish, I want to say that I learned a lot on how to work on a project, and how to work in a organized way in a group. In my personal opinion, the approach of 'setting us free' and then correct us is pretty good, but also I think that it will be better to give some feedback earlier in the time :).
 ## Boran Demir
+
+
+From my perspective, this was a quite well-represented experience in developing software with a group, especially considering that the team had never worked together before. I am genuinely grateful to my valuable colleagues. We learned significant lessons about software development as a group.
+
+Although our development process didn't go as perfectly as planned in the beginning, with some errors and delays in our work, these setbacks did not hinder us from delivering a successful project in the end. I believe this showcases how well-organized our team is and how motivated we are for this job. Throughout this project, I gained a deeper understanding and, more importantly, firsthand experience of how crucial effective communication is in completing the work and how a cohesive team can navigate challenges even in a simulated development environment.
+
+In conclusion, we have come a long way as a team. On a personal note, I am grateful to Marcus and Manuel for their understanding of the concept of teamwork. Lastly, I am especially grateful to Ismael. He sparked everyone's interest in the subject and consistently pushed us towards success.
+
 ## Marcos Redondo Madruga
 
 From my point of view, this has been a very valuable learning experience. Although it has cost me sleep on more than one occasion throughout the semester and has been a significant source of stress, I believe it has been one of the projects in my academic career that will serve me the most in the long run. It has taught me to work better in a team (though my teammates deserve credit for their substantial work and effort, as they are truly amazing individuals), to better organize my projects, and to face frustration more effectively when things don't go well or when we receive less-than-positive feedback during meetings with the boss (Ismael).
