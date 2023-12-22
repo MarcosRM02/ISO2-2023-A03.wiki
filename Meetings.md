@@ -160,6 +160,7 @@ This meeting has lasted an hour and a half. We have taken some relevant decision
 * The development of the iterations is stopped.  
 * We are going to focus on doing the testing and the release plan.  
 * If we have some time left, then we will resume the development of the iterations.  
+* We have also decided that we will increment the the mayor number in the version of our systems, given that we redevelop it on maven and we consider that is a big change to be taken into account.
   
   
 Attendance:
