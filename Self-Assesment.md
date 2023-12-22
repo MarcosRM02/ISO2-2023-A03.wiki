@@ -37,7 +37,7 @@ To improve the course, as I've mentioned in class, I believe there should be a d
 
 As a conclusion to this project, I would like to express my gratitude to Ismael, our practical and theoretical instructor. He has made a great effort to inculcate in us the correct way of doing things and has imparted valuable values that are often overlooked. It's not a bad thing to be reminded of them more frequently. Thank you very much, and I believe the effort you've put in has not been in vain, at least in my case.
 
-## Tips For Future Srudents
+## Tips For Future Students
 
 Our recommendations for future students are: 
 * Not to get frustrated, as emphasized at the beginning of the project. The important thing is to make mistakes and learn from them to truly understand this working model. 
