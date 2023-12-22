@@ -39,6 +39,6 @@ As a conclusion to this project, I would like to express my gratitude to Ismael,
 
 ## For Future Srudents
 
-Our recommendation for future students are: 
+Our recommendations for future students are: 
 * Not to get frustrated, as emphasized at the beginning of the project. The important thing is to make mistakes and learn from them to truly understand this working model. 
 * It's crucial to strictly follow the guidelines provided by the professors, especially when given a three-month timeframe for project completion.
